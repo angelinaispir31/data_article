@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_30bbb9c50afe45750ee2caa928cde0d4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_30bbb9c50afe45750ee2caa928cde0d4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_30bbb9c50afe45750ee2caa928cde0d4 = L.map(
+                "map_30bbb9c50afe45750ee2caa928cde0d4",
+                {
+                    center: [40.84, -73.91],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8562cf5ec525d5474c32809d946a19a0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8562cf5ec525d5474c32809d946a19a0.addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+            var circle_marker_d0bf42b99283bea6fa2a75b95a94146f = L.circleMarker(
+                [40.83137894607, -73.92895352998],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 24.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_9c1d629aafb4f43e6a91ad969db08c68 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff31e34caab39f414d50d589b7677e0e = $(`<div id="html_ff31e34caab39f414d50d589b7677e0e" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 950 WOODYCREST AVENUE<br>     <b>ZIP:</b> 10452.0<br>     <b>Complaints:</b> 194     </div>`)[0];
+                popup_9c1d629aafb4f43e6a91ad969db08c68.setContent(html_ff31e34caab39f414d50d589b7677e0e);
+            
+        
+
+        circle_marker_d0bf42b99283bea6fa2a75b95a94146f.bindPopup(popup_9c1d629aafb4f43e6a91ad969db08c68)
+        ;
+
+        
+    
+    
+            var circle_marker_4aca74c12ad522a953b022b178cf2e71 = L.circleMarker(
+                [40.85482728193, -73.92943094676],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 15.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_2660ef38aa97f42be72d0f77d692f47e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0181749ae4ff39ce73ae62d60780f0d1 = $(`<div id="html_0181749ae4ff39ce73ae62d60780f0d1" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 599 WEST  190 STREET<br>     <b>ZIP:</b> 10040.0<br>     <b>Complaints:</b> 122     </div>`)[0];
+                popup_2660ef38aa97f42be72d0f77d692f47e.setContent(html_0181749ae4ff39ce73ae62d60780f0d1);
+            
+        
+
+        circle_marker_4aca74c12ad522a953b022b178cf2e71.bindPopup(popup_2660ef38aa97f42be72d0f77d692f47e)
+        ;
+
+        
+    
+    
+            var circle_marker_f1101fce731d5cb9354e09652f1cbf12 = L.circleMarker(
+                [40.82608243534, -73.95169398314],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_3a3b9533fb1a1eebbe8a3353354159fa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c45935b19003d1e6d95f7690946a3ed8 = $(`<div id="html_c45935b19003d1e6d95f7690946a3ed8" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 615 WEST  144 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 114     </div>`)[0];
+                popup_3a3b9533fb1a1eebbe8a3353354159fa.setContent(html_c45935b19003d1e6d95f7690946a3ed8);
+            
+        
+
+        circle_marker_f1101fce731d5cb9354e09652f1cbf12.bindPopup(popup_3a3b9533fb1a1eebbe8a3353354159fa)
+        ;
+
+        
+    
+    
+            var circle_marker_6cbf8de3b0debd64694b4d7c6f184613 = L.circleMarker(
+                [40.82408197351, -73.95274687],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 13.125, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_dc850e7ca33fd33652600387fba961ea = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_063fd8f67abef0912b95c0e45ec049f0 = $(`<div id="html_063fd8f67abef0912b95c0e45ec049f0" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 605 WEST  141 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 105     </div>`)[0];
+                popup_dc850e7ca33fd33652600387fba961ea.setContent(html_063fd8f67abef0912b95c0e45ec049f0);
+            
+        
+
+        circle_marker_6cbf8de3b0debd64694b4d7c6f184613.bindPopup(popup_dc850e7ca33fd33652600387fba961ea)
+        ;
+
+        
+    
+    
+            var circle_marker_6e00469f5946e806419e6e94fbaeb2e5 = L.circleMarker(
+                [40.82781896107, -73.87418207066],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_6a0c9c38e02ab76894ea9a7baf1b09b2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5d6b622bc301ebd34346c641904944d6 = $(`<div id="html_5d6b622bc301ebd34346c641904944d6" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1145 MORRISON AVENUE<br>     <b>ZIP:</b> 10472.0<br>     <b>Complaints:</b> 100     </div>`)[0];
+                popup_6a0c9c38e02ab76894ea9a7baf1b09b2.setContent(html_5d6b622bc301ebd34346c641904944d6);
+            
+        
+
+        circle_marker_6e00469f5946e806419e6e94fbaeb2e5.bindPopup(popup_6a0c9c38e02ab76894ea9a7baf1b09b2)
+        ;
+
+        
+    
+    
+            var circle_marker_33a87df2050c9147f809e9f1844d66d0 = L.circleMarker(
+                [40.83587908905, -73.91883725891],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 11.75, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_3ff3119509c6b2ef7a372c4cd3df0e5b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cbf226ba9b61c4ca79cba106ab6d6f37 = $(`<div id="html_cbf226ba9b61c4ca79cba106ab6d6f37" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1240 WALTON AVENUE<br>     <b>ZIP:</b> 10452.0<br>     <b>Complaints:</b> 94     </div>`)[0];
+                popup_3ff3119509c6b2ef7a372c4cd3df0e5b.setContent(html_cbf226ba9b61c4ca79cba106ab6d6f37);
+            
+        
+
+        circle_marker_33a87df2050c9147f809e9f1844d66d0.bindPopup(popup_3ff3119509c6b2ef7a372c4cd3df0e5b)
+        ;
+
+        
+    
+    
+            var circle_marker_50a9398fc243371819ddaf41699b9275 = L.circleMarker(
+                [40.87514540014, -73.91215405364],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 11.5, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_fc8d7235bee5ba2f8041941e3ff71b81 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b55591beac9fbcfeca1cab7447085cfa = $(`<div id="html_b55591beac9fbcfeca1cab7447085cfa" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1 JACOBUS PLACE<br>     <b>ZIP:</b> 10463.0<br>     <b>Complaints:</b> 92     </div>`)[0];
+                popup_fc8d7235bee5ba2f8041941e3ff71b81.setContent(html_b55591beac9fbcfeca1cab7447085cfa);
+            
+        
+
+        circle_marker_50a9398fc243371819ddaf41699b9275.bindPopup(popup_fc8d7235bee5ba2f8041941e3ff71b81)
+        ;
+
+        
+    
+    
+            var circle_marker_78279e9891c352035f3689fc9baf8591 = L.circleMarker(
+                [40.86641632354, -73.91834082252],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.75, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_089eca65dd00ae289308503c0f098969 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0b04fdbf88721376946a1443dda28fcd = $(`<div id="html_0b04fdbf88721376946a1443dda28fcd" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 264 SHERMAN AVENUE<br>     <b>ZIP:</b> 10034.0<br>     <b>Complaints:</b> 86     </div>`)[0];
+                popup_089eca65dd00ae289308503c0f098969.setContent(html_0b04fdbf88721376946a1443dda28fcd);
+            
+        
+
+        circle_marker_78279e9891c352035f3689fc9baf8591.bindPopup(popup_089eca65dd00ae289308503c0f098969)
+        ;
+
+        
+    
+    
+            var circle_marker_af58377d0ee1fd0213412d9628148cbc = L.circleMarker(
+                [40.59630644547, -73.99244901469],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.75, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_bcc8ee2747f8ac40cafd22c7955b3bcf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fbe5794898872b2f2f128f84a208738f = $(`<div id="html_fbe5794898872b2f2f128f84a208738f" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 8753 24 AVENUE<br>     <b>ZIP:</b> 11214.0<br>     <b>Complaints:</b> 86     </div>`)[0];
+                popup_bcc8ee2747f8ac40cafd22c7955b3bcf.setContent(html_fbe5794898872b2f2f128f84a208738f);
+            
+        
+
+        circle_marker_af58377d0ee1fd0213412d9628148cbc.bindPopup(popup_bcc8ee2747f8ac40cafd22c7955b3bcf)
+        ;
+
+        
+    
+    
+            var circle_marker_ee059dfe73d699db1a1ff9230fa939f8 = L.circleMarker(
+                [40.82003081302, -73.95285090945],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_9918e7cf13ac774391ccffb4d169b23b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_96765679f1946f6170ec3c8265a6430d = $(`<div id="html_96765679f1946f6170ec3c8265a6430d" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 514 WEST  136 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 82     </div>`)[0];
+                popup_9918e7cf13ac774391ccffb4d169b23b.setContent(html_96765679f1946f6170ec3c8265a6430d);
+            
+        
+
+        circle_marker_ee059dfe73d699db1a1ff9230fa939f8.bindPopup(popup_9918e7cf13ac774391ccffb4d169b23b)
+        ;
+
+        
+    
+    
+            var circle_marker_c29dbef643dd7a4802a0b1fdc2c94b75 = L.circleMarker(
+                [40.86656164536, -73.90389677407],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_a6c2e5e69e959a996d54ffb5e8722df1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fb29dac86b6dc5752309fefc4c014e7e = $(`<div id="html_fb29dac86b6dc5752309fefc4c014e7e" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2516 WEBB AVENUE<br>     <b>ZIP:</b> 10468.0<br>     <b>Complaints:</b> 80     </div>`)[0];
+                popup_a6c2e5e69e959a996d54ffb5e8722df1.setContent(html_fb29dac86b6dc5752309fefc4c014e7e);
+            
+        
+
+        circle_marker_c29dbef643dd7a4802a0b1fdc2c94b75.bindPopup(popup_a6c2e5e69e959a996d54ffb5e8722df1)
+        ;
+
+        
+    
+    
+            var circle_marker_a0174be7eabaa4069aec7b5cd62d8715 = L.circleMarker(
+                [40.86771566457, -73.88161246881],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 9.5, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_018094c327ac73c6d594de93fe1a8e6f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8191262add554ae6c8e196d3539d0642 = $(`<div id="html_8191262add554ae6c8e196d3539d0642" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2995 BOTANICAL SQUARE<br>     <b>ZIP:</b> 10458.0<br>     <b>Complaints:</b> 76     </div>`)[0];
+                popup_018094c327ac73c6d594de93fe1a8e6f.setContent(html_8191262add554ae6c8e196d3539d0642);
+            
+        
+
+        circle_marker_a0174be7eabaa4069aec7b5cd62d8715.bindPopup(popup_018094c327ac73c6d594de93fe1a8e6f)
+        ;
+
+        
+    
+    
+            var circle_marker_70cecd01de899526b3060ed032a3b229 = L.circleMarker(
+                [40.83138719133, -73.92897158905],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 9.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_f74f813abba2b0effc643a522e9ad7d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b3e81e30489f5407cfe8bdf26c5a7dd5 = $(`<div id="html_b3e81e30489f5407cfe8bdf26c5a7dd5" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 951 WOODYCREST AVENUE<br>     <b>ZIP:</b> 10452.0<br>     <b>Complaints:</b> 74     </div>`)[0];
+                popup_f74f813abba2b0effc643a522e9ad7d3.setContent(html_b3e81e30489f5407cfe8bdf26c5a7dd5);
+            
+        
+
+        circle_marker_70cecd01de899526b3060ed032a3b229.bindPopup(popup_f74f813abba2b0effc643a522e9ad7d3)
+        ;
+
+        
+    
+    
+            var circle_marker_12bde645ea87672190f8e8d842da4e94 = L.circleMarker(
+                [40.87645452418, -73.90850013894],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 9.0, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_1865d54f122f67cda708e476d27be952 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_332bf908290f3aa5cdd53dc8057d0bad = $(`<div id="html_332bf908290f3aa5cdd53dc8057d0bad" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 130 WEST  228 STREET<br>     <b>ZIP:</b> 10463.0<br>     <b>Complaints:</b> 72     </div>`)[0];
+                popup_1865d54f122f67cda708e476d27be952.setContent(html_332bf908290f3aa5cdd53dc8057d0bad);
+            
+        
+
+        circle_marker_12bde645ea87672190f8e8d842da4e94.bindPopup(popup_1865d54f122f67cda708e476d27be952)
+        ;
+
+        
+    
+    
+            var circle_marker_f50238d5fa48b4c686d4e0d09d0962e1 = L.circleMarker(
+                [40.85514181944, -73.86386054374],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 8.75, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_38320752f9465ece0c15f6f1e00bf3d8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b9ccb024cc07a656a493cc3254070168 = $(`<div id="html_b9ccb024cc07a656a493cc3254070168" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2147 BARNES AVENUE<br>     <b>ZIP:</b> 10462.0<br>     <b>Complaints:</b> 70     </div>`)[0];
+                popup_38320752f9465ece0c15f6f1e00bf3d8.setContent(html_b9ccb024cc07a656a493cc3254070168);
+            
+        
+
+        circle_marker_f50238d5fa48b4c686d4e0d09d0962e1.bindPopup(popup_38320752f9465ece0c15f6f1e00bf3d8)
+        ;
+
+        
+    
+    
+            var circle_marker_d4c2f965107399bcbdb99449d2cb1455 = L.circleMarker(
+                [40.84628290533, -73.93885186673],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 8.625, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_f0c4298faba9afe4802cd5911f35e211 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_86fdcf116bc8ae64cec49d05ba82794d = $(`<div id="html_86fdcf116bc8ae64cec49d05ba82794d" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 715 WEST  175 STREET<br>     <b>ZIP:</b> 10033.0<br>     <b>Complaints:</b> 69     </div>`)[0];
+                popup_f0c4298faba9afe4802cd5911f35e211.setContent(html_86fdcf116bc8ae64cec49d05ba82794d);
+            
+        
+
+        circle_marker_d4c2f965107399bcbdb99449d2cb1455.bindPopup(popup_f0c4298faba9afe4802cd5911f35e211)
+        ;
+
+        
+    
+    
+            var circle_marker_6e977ee2d589b017b734ec4a01202ca3 = L.circleMarker(
+                [40.82510431855, -73.94936777115],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 8.375, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_950050d6d1151cd49e5f55ebc599b024 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4d106ac0224283ce699606e4dcc1a8d3 = $(`<div id="html_4d106ac0224283ce699606e4dcc1a8d3" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 545 WEST  144 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 67     </div>`)[0];
+                popup_950050d6d1151cd49e5f55ebc599b024.setContent(html_4d106ac0224283ce699606e4dcc1a8d3);
+            
+        
+
+        circle_marker_6e977ee2d589b017b734ec4a01202ca3.bindPopup(popup_950050d6d1151cd49e5f55ebc599b024)
+        ;
+
+        
+    
+    
+            var circle_marker_400c71f270f7e5eac88791d250d5a3db = L.circleMarker(
+                [40.70103112565, -73.91661031424],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 8.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_5f12a9b293e49cacd5e8334d6edd7faf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_84fa7569b170b29fee314e67b051349f = $(`<div id="html_84fa7569b170b29fee314e67b051349f" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1399 GREENE AVENUE<br>     <b>ZIP:</b> 11237.0<br>     <b>Complaints:</b> 66     </div>`)[0];
+                popup_5f12a9b293e49cacd5e8334d6edd7faf.setContent(html_84fa7569b170b29fee314e67b051349f);
+            
+        
+
+        circle_marker_400c71f270f7e5eac88791d250d5a3db.bindPopup(popup_5f12a9b293e49cacd5e8334d6edd7faf)
+        ;
+
+        
+    
+    
+            var circle_marker_5ca8174252db4dcc39bbd416f70d6d51 = L.circleMarker(
+                [40.81918542662, -73.9528189922],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 8.25, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_25b1edd279fc12e2f61976afc69c2b9d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2749255f8688bc954f8a3a63649f20dd = $(`<div id="html_2749255f8688bc954f8a3a63649f20dd" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 510 WEST  135 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 66     </div>`)[0];
+                popup_25b1edd279fc12e2f61976afc69c2b9d.setContent(html_2749255f8688bc954f8a3a63649f20dd);
+            
+        
+
+        circle_marker_5ca8174252db4dcc39bbd416f70d6d51.bindPopup(popup_25b1edd279fc12e2f61976afc69c2b9d)
+        ;
+
+        
+    
+    
+            var circle_marker_55a1ce042689b4602beddd11936d5a96 = L.circleMarker(
+                [40.83453007332, -73.9208264648],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.875, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_74dc4a4ed51e66fca80c60281f371daa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4f1af584740a1b519d0a923365e82dbb = $(`<div id="html_4f1af584740a1b519d0a923365e82dbb" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1165 GERARD AVENUE<br>     <b>ZIP:</b> 10452.0<br>     <b>Complaints:</b> 63     </div>`)[0];
+                popup_74dc4a4ed51e66fca80c60281f371daa.setContent(html_4f1af584740a1b519d0a923365e82dbb);
+            
+        
+
+        circle_marker_55a1ce042689b4602beddd11936d5a96.bindPopup(popup_74dc4a4ed51e66fca80c60281f371daa)
+        ;
+
+        
+    
+    
+            var circle_marker_4752d5fc62394786c1ad4f06b1b3934e = L.circleMarker(
+                [40.87294626642, -73.90444800061],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.75, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_d568d7f2f4865660f18abead49894639 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_402a7685b782d0d5bd2b6425dedae698 = $(`<div id="html_402a7685b782d0d5bd2b6425dedae698" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2805 HEATH AVENUE<br>     <b>ZIP:</b> 10463.0<br>     <b>Complaints:</b> 62     </div>`)[0];
+                popup_d568d7f2f4865660f18abead49894639.setContent(html_402a7685b782d0d5bd2b6425dedae698);
+            
+        
+
+        circle_marker_4752d5fc62394786c1ad4f06b1b3934e.bindPopup(popup_d568d7f2f4865660f18abead49894639)
+        ;
+
+        
+    
+    
+            var circle_marker_339e5e1036e8b13be3e8d7dfe30c10bd = L.circleMarker(
+                [40.83589954195, -73.89045789868],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.625, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_d42c184f79fa2c2f3dd3dad3f026418e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f4d65708bb5a66bc68f4c9cd0404eb81 = $(`<div id="html_f4d65708bb5a66bc68f4c9cd0404eb81" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 1619 BOSTON ROAD<br>     <b>ZIP:</b> 10460.0<br>     <b>Complaints:</b> 61     </div>`)[0];
+                popup_d42c184f79fa2c2f3dd3dad3f026418e.setContent(html_f4d65708bb5a66bc68f4c9cd0404eb81);
+            
+        
+
+        circle_marker_339e5e1036e8b13be3e8d7dfe30c10bd.bindPopup(popup_d42c184f79fa2c2f3dd3dad3f026418e)
+        ;
+
+        
+    
+    
+            var circle_marker_723093c572326137cd51b30263bf3488 = L.circleMarker(
+                [40.82043272484, -73.95583855854],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.5, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_6301e708c892f6a33b2dc0178da53cd5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_34bff1bc833f856295146d174196f260 = $(`<div id="html_34bff1bc833f856295146d174196f260" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 619 WEST  135 STREET<br>     <b>ZIP:</b> 10031.0<br>     <b>Complaints:</b> 60     </div>`)[0];
+                popup_6301e708c892f6a33b2dc0178da53cd5.setContent(html_34bff1bc833f856295146d174196f260);
+            
+        
+
+        circle_marker_723093c572326137cd51b30263bf3488.bindPopup(popup_6301e708c892f6a33b2dc0178da53cd5)
+        ;
+
+        
+    
+    
+            var circle_marker_f71ac44befa9aeb2827f7416930a5322 = L.circleMarker(
+                [40.85384582604, -73.8657826542],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.375, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_618096ec26019e5c8222d9ce94776041 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9627f20e0863c4057ef1d6e343f34b90 = $(`<div id="html_9627f20e0863c4057ef1d6e343f34b90" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2125 HOLLAND AVENUE<br>     <b>ZIP:</b> 10462.0<br>     <b>Complaints:</b> 59     </div>`)[0];
+                popup_618096ec26019e5c8222d9ce94776041.setContent(html_9627f20e0863c4057ef1d6e343f34b90);
+            
+        
+
+        circle_marker_f71ac44befa9aeb2827f7416930a5322.bindPopup(popup_618096ec26019e5c8222d9ce94776041)
+        ;
+
+        
+    
+    
+            var circle_marker_0bbc783fb82919c0e7bac7366da6f27c = L.circleMarker(
+                [40.87378955737, -73.9052603618],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 7.375, "stroke": true, "weight": 3}
+            ).addTo(map_30bbb9c50afe45750ee2caa928cde0d4);
+        
+    
+        var popup_cf0725fa2972c7dfaadcde7aea173244 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a7cfa36daaccbb50af76065054ae79c = $(`<div id="html_3a7cfa36daaccbb50af76065054ae79c" style="width: 100.0%; height: 100.0%;">     <b>Address:</b> 2820 BAILEY AVENUE<br>     <b>ZIP:</b> 10463.0<br>     <b>Complaints:</b> 59     </div>`)[0];
+                popup_cf0725fa2972c7dfaadcde7aea173244.setContent(html_3a7cfa36daaccbb50af76065054ae79c);
+            
+        
+
+        circle_marker_0bbc783fb82919c0e7bac7366da6f27c.bindPopup(popup_cf0725fa2972c7dfaadcde7aea173244)
+        ;
+
+        
+    
+</script>
+</html>
